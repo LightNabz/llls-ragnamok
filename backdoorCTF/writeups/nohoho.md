@@ -1,4 +1,15 @@
-# NO HO HO — Writeup
+---
+title: NO HO HO
+category: misc
+---
+
+# NO HO HO
+
+- **CTF:** BackdoorCTF
+- **Category:** Misc
+- **Flag:** `flag{h0_h0_h0_y0u_g0t_0_n1c3_l157_f0r_n3x7_t3n_y34rs}`
+
+---
 
 **TL;DR:** We got baited into a gorgeous crypto rabbit hole, confirmed a secure-element is actually secure (annoying), and the real vuln was "the rate limiter forgets itself if you just reconnect." Solved with ~10 hours 40 minutes of raw brute force, 2 hours before the CTF ended.
 

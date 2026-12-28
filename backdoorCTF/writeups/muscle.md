@@ -1,3 +1,14 @@
+---
+title: Muscle
+category: pwn
+---
+
+# Muscle
+
+- **CTF:** BackdoorCTF
+- **Category:** Pwn
+- **Author:** g4rud4
+- **Flag:** `flag{evenintheeraofdoomfsopisjustsoso..}`
 
 # Pwn CTF Writeup — `chall`
 

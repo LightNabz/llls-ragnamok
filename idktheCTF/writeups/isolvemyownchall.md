@@ -1,9 +1,16 @@
+---
+title: I solved my own chall
+category: osint
+---
+
 # I solved my own chall
 
+- **CTF:** idktheCTF
 - **Category:** OSINT
 - **Points:** 400
 - **Author:** Qu1ck5h0t
 - **Solver:** nabnab
+- **Flag:** `idk{c0pP3rsm1th_o3ly_usef00l_iff_yo_a_d4m_Ghub_L4rp3r}`
 
 ## Challenge Prompt
 > I made this really cool crypto chall that I solved but now I can't find it anywhere lololol

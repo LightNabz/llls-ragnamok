@@ -1,3 +1,15 @@
+---
+title: Chronicle
+category: pwn
+---
+
+# Chronicle
+
+- **CTF:** BackdoorCTF
+- **Category:** Pwn
+- **Author:** g4rud4
+- **Solver:** nabnab
+- **Flag:** `flag{you_think_im_crazy_the_way_ive_been_cooking_this}`
 
 # Pwn CTF Writeup — `chronicle`
 

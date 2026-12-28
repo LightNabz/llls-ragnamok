@@ -1,11 +1,16 @@
+---
+title: Come on.. not Island Man again!
+category: forensics
+---
+
 # Writeup: Come on.. not Island Man again!
 
-* **Category:** Forensics / Misc
-* **Points:** 300
-* **Author:** `zemi`
-* **File:** `contracts.pdf` (~14 MB, 95 pages, PDF 1.7 exported from LibreOffice Draw 25.2.7.2)
-* **Flag:** `idk{41n7_n0_w4y_th3_b1g_5te1n_c0mm1t3d}`
-* **Solver:** nabnab
+- **CTF:** idktheCTF
+- **Category:** Forensics / Misc
+- **Points:** 300
+- **Author:** zemi
+- **Solver:** nabnab
+- **Flag:** `idk{41n7_n0_w4y_th3_b1g_5te1n_c0mm1t3d}`
 
 <img src="images/bigstein.png" alt="Picture 1" width="200">
 

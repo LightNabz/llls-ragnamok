@@ -1,9 +1,15 @@
+---
+title: Planes and tanks
+category: osint
+---
+
 # Planes and tanks
 
+- **CTF:** idktheCTF
 - **Category:** OSINT
 - **Points:** 300
-- **Flag format:** `idk{xx.xx,xx.xx-it_will_be_five_words}`
 - **Solver:** nabnab
+- **Flag:** `idk{32.92,-85.97-lake_martin_invitational_marching_contest}`
 
 ## Challenge Prompt
 > I was competing at an event and when I got there the had a ton of cool military equipment.  

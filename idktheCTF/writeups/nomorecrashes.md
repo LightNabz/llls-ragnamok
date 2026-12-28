@@ -1,10 +1,15 @@
+---
+title: No More Crashes
+category: pwn
+---
+
 # No More Crashes
 
+- **CTF:** idktheCTF
 - **Category:** Pwn
 - **Points:** 200
-- **Solves:** 26
-- **Flag format:** `idk{...}`
 - **Solver:** nabnab
+- **Flag:** `idk{1dk_H0w_4_Cr45H_6Av3_y0U_tH3_f146_9b3ea409970ff62d11813c552}`
 
 ## Challenge Prompt
 > My programs always run into segmentation faults and it's so annoying! Luckily for me, I found a way to make segmentation faults never crash the program ever again.

@@ -1,3 +1,14 @@
+---
+title: Drinks
+category: osint
+---
+
+# Drinks
+
+- **CTF:** BackdoorCTF
+- **Category:** OSINT
+- **Author:** g4rud4
+- **Flag:** `flag{bobby's bar_53.3474,-6.2603}`
 
 # Drinks (OSINT) — Writeup
 

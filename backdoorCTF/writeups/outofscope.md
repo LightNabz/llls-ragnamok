@@ -1,9 +1,14 @@
+---
+title: Out of Scope
+category: forensics
+---
 
-# Out of Scope: CTF Writeup
+# Out of Scope
 
-**Flag:** `flag{c2p4_k3str3l_bl1nd_sp0t_715m}`
+- **CTF:** BackdoorCTF
+- **Category:** Forensics / Crypto
+- **Flag:** `flag{c2p4_k3str3l_bl1nd_sp0t_715m}`
 
-**Category:** Forensics / Crypto\
 **Artifact:** `evidence.jpg` (C2PA-signed JPEG) plus `root_ca.pem`
 
 ## How I solved it, and who helped
