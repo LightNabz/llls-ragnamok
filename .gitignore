@@ -1,2 +1,4 @@
 scripts/chronicle/challenge
 scripts/chronicle/lib/
+node_modules/
+dist/

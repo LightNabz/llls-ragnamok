@@ -93,6 +93,7 @@ function shell(ctfs, activeUrl, title, inner) {
 <title>${esc(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/img/tung-chan.png">
 <link rel="stylesheet" href="/style.css">
 </head><body>
 <div class="scrim" id="scrim"></div>
@@ -125,6 +126,10 @@ function landing(ctfs, all) {
     <p class="crumb">overview</p>
     <h2 class="doc-title">LLLS Ragnamok</h2>
     <p class="lead">Larp Larp Larp Sahur. Writeups from the CTFs we play. Pick one from the sidebar, or search across all of them.</p>
+    <div class="mascots">
+      <img src="/img/tung-chan.png" alt="Tung-chan" height="200">
+      <img src="/img/mok.png" alt="Mok" height="200">
+    </div>
     <div class="stats"><div class="stat"><b>${all.length}</b><span>writeups</span></div><div class="stat"><b>${ctfs.length}</b><span>CTFs</span></div></div>
     ${ctfs.map(c => `<h3 class="ctf-h">${esc(c.name)}</h3><ul class="ctf-list">${c.docs.map(d => `<li><a href="${d.url}">${esc(d.title)}</a></li>`).join('')}</ul>`).join('')}
     <a class="cta" href="${REPO}" target="_blank" rel="noopener">view the repo on GitHub</a>`);
@@ -147,6 +152,8 @@ async function main() {
     JSON.stringify(all.map(d => ({ t: d.title, c: d.ctf, u: d.url, x: d.text }))));
   // site assets
   for (const f of ['style.css', 'app.js']) await fs.copyFile(path.join(ROOT, 'site', f), path.join(DIST, f));
+  // team images (favicon + landing page)
+  await fs.cp(path.join(ROOT, 'assets', 'images'), path.join(DIST, 'img'), { recursive: true });
   // writeup assets (images etc.): everything in writeups/ that isn't .md
   for (const c of ctfs) {
     await fs.cp(c.dir, path.join(DIST, 'assets', c.name), {
