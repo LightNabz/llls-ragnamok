@@ -10,13 +10,15 @@ Here’s a ready-to-paste writeup—including the full rabbit-hole detours so it
 * **File:** `contracts.pdf` (~14 MB, 95 pages, PDF 1.7 exported from LibreOffice Draw 25.2.7.2)
 * **Flag:** `idk{41n7_n0_w4y_th3_b1g_5te1n_c0mm1t3d}`
 
+<img src="images/bigstein.png" alt="Picture 1" width="200">
 
+ayo diddy sus 💀
 
 ---
 
 ## 1. Initial Recon
 
-The prompt gives us a PDF named `contracts.pdf` with the description:
+The chall gives us a PDF named `contracts.pdf` with the description:
 
 > *"Investigate the Epstein contacts PDF for hidden data he may have stored inside."*
 > 
@@ -33,6 +35,8 @@ First pass with `binwalk`, `pdfdetach`, and `exiftool`:
 * `exiftool contracts.pdf` → clean, stock LibreOffice 25.2.7.2 metadata (95 pages, created `2026-02-01T18:19:29+05:30`)
 
 Scrolling through the PDF, page 1 immediately gives us a classic "bad redaction" clue sitting right on top of a black box:
+
+<img src="images/ghisaline.png" alt="Picture 1" width="200">
 
 ```text
 XOR_KEY GHISLAINE
@@ -114,7 +118,6 @@ Looking at the first three bytes:
 
 ```text
 8c 0d 04
-
 ```
 
 * **`0x8c`** = OpenPGP old-format packet tag byte for **Tag 3 (Symmetric-Key Encrypted Session Key / SKESK)** with a 1-byte length field
