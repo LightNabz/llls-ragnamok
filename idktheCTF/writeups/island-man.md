@@ -5,6 +5,7 @@
 * **Author:** `zemi`
 * **File:** `contracts.pdf` (~14 MB, 95 pages, PDF 1.7 exported from LibreOffice Draw 25.2.7.2)
 * **Flag:** `idk{41n7_n0_w4y_th3_b1g_5te1n_c0mm1t3d}`
+* **Solver:** nabnab
 
 <img src="images/bigstein.png" alt="Picture 1" width="200">
 

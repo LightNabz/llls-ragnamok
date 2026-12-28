@@ -3,6 +3,7 @@
 - **Category:** OSINT
 - **Points:** 400
 - **Author:** Qu1ck5h0t
+- **Solver:** nabnab
 
 ## Challenge Prompt
 > I made this really cool crypto chall that I solved but now I can't find it anywhere lololol

@@ -3,6 +3,7 @@
 - **Category:** OSINT
 - **Points:** 300
 - **Flag format:** `idk{xx.xx,xx.xx-it_will_be_five_words}`
+- **Solver:** nabnab
 
 ## Challenge Prompt
 > I was competing at an event and when I got there the had a ton of cool military equipment.  
