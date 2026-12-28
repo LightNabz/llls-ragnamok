@@ -1,7 +1,3 @@
-Here’s a ready-to-paste writeup—including the full rabbit-hole detours so it actually reads like a real CTF solve instead of a fake "and then I magically guessed it on the first try."
-
----
-
 # Writeup: Come on.. not Island Man again!
 
 * **Category:** Forensics / Misc
